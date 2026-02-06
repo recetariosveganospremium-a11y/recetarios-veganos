@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Recetarios Veganos Premium 🌱</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #f5fff8, #e9f8ef);
+      color: #1f2933;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      margin-bottom: 15px;
+    }
+
+    header h1 span {
+      color: #16a34a;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #4b5563;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+      align-items: center;
+      margin-bottom: 80px;
+    }
+
+    .hero-card {
+      background: white;
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    }
+
+    .hero-card h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+
+    .hero-card ul {
+      list-style: none;
+      margin: 25px 0;
+    }
+
+    .hero-card ul li {
+      margin-bottom: 12px;
+      font-size: 1rem;
+    }
+
+    .hero-card ul li::before {
+      content: "🌱 ";
+    }
+
+    .price {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: #16a34a;
+      margin-bottom: 10px;
+    }
+
+    .old-price {
+      text-decoration: line-through;
+      color: #9ca3af;
+      font-size: 1rem;
+    }
+
+    .cta {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 15px 28px;
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: white;
+      border-radius: 999px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 10px 25px rgba(22,163,74,0.4);
+    }
+
+    .cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 15px 35px rgba(22,163,74,0.5);
+    }
+
+    .benefits {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-bottom: 80px;
+    }
+
+    .benefit {
+      background: white;
+      padding: 30px;
+      border-radius: 18px;
+      text-align: center;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.06);
+    }
+
+    .benefit h3 {
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+    }
+
+    .benefit p {
+      color: #4b5563;
+      font-size: 0.95rem;
+    }
+
+    .final-cta {
+      text-align: center;
+      background: linear-gradient(135deg, #16a34a, #22c55e);
+      padding: 60px 20px;
+      border-radius: 30px;
+      color: white;
+    }
+
+    .final-cta h2 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    .final-cta p {
+      font-size: 1.2rem;
+      margin-bottom: 25px;
+      opacity: 0.95;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      font-size: 0.9rem;
+      color: #6b7280;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <header>
+      <h1>Recetarios Veganos <span>Premium</span></h1>
+      <p>
+        Deja de improvisar qué comer 🌱  
+        Descubre un sistema práctico de recetas veganas fáciles, deliciosas y listas para tu día a día.
+      </p>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h2>¿Qué incluye?</h2>
+        <ul>
+          <li>+100 recetas veganas profesionales</li>
+          <li>Desayunos, comidas, cenas y snacks</li>
+          <li>Listas del súper incluidas</li>
+          <li>Ideal para principiantes y ocupados</li>
+          <li>Entrega inmediata en PDF</li>
+        </ul>
+      </div>
+
+      <div class="hero-card">
+        <h2>Acceso hoy</h2>
+        <div class="price">$150 MXN</div>
+        <div class="old-price">Antes $500 MXN</div>
+
+        <a class="cta" href="https://wa.me/521XXXXXXXXXX">
+          Quiero mis recetarios 🌱
+        </a>
+
+        <p style="margin-top:15px; font-size:0.9rem; color:#6b7280;">
+          Pago único · Sin suscripciones · Acceso inmediato
+        </p>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div class="benefit">
+        <h3>🍽️ Comer sin estrés</h3>
+        <p>Olvídate de pensar qué cocinar todos los días. Todo ya está planeado.</p>
+      </div>
+
+      <div class="benefit">
+        <h3>⏱️ Ahorra tiempo</h3>
+        <p>Recetas prácticas, rápidas y con ingredientes fáciles de conseguir.</p>
+      </div>
+
+      <div class="benefit">
+        <h3>💚 Alimentación consciente</h3>
+        <p>Mejora tus hábitos sin dietas extremas ni complicaciones.</p>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <h2>Empieza hoy 🌱</h2>
+      <p>
+        Miles de personas ya simplificaron su alimentación vegana.  
+        Tú puedes ser el siguiente.
+      </p>
+
+      <a class="cta" href="https://wa.me/521XXXXXXXXXX">
+        Acceder ahora
+      </a>
+    </section>
+
+    <footer>
+      © 2026 Recetarios Veganos Premium · Todos los derechos reservados
+    </footer>
+
+  </div>
+</body>
+</html>
